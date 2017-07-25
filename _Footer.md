@@ -1,1 +1,1 @@
-WIKI FOOTER TO CUSTOM
+[FAQ](#FAQ) | [About](#about)
